@@ -1,0 +1,42 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<section class="page-hero">
+    <h1>💱 Currency Converter</h1>
+    <p>Convert Brazilian Reais to Euros with real-time exchange rates</p>
+</section>
+
+<section class="converter-section">
+    <div class="converter-card">
+        <div class="rate-display">
+            <p class="rate-label">Current Exchange Rate</p>
+            <p class="rate-value">1 EUR = <span id="rate">...</span> BRL</p>
+            <p class="rate-updated">Updated in real-time</p>
+        </div>
+
+        <div class="converter-inputs">
+            <div class="input-group">
+                <label>🇧🇷 Brazilian Reais (BRL)</label>
+                <input type="number" id="brl-input" placeholder="Enter amount in BRL" min="0">
+            </div>
+
+            <div class="swap-icon">⇄</div>
+
+            <div class="input-group">
+                <label>🇪🇺 Euros (EUR)</label>
+                <input type="number" id="eur-input" placeholder="Result in EUR" min="0">
+            </div>
+        </div>
+
+        <div class="converter-examples">
+            <p class="examples-title">Quick conversions</p>
+            <div class="examples-grid">
+                <button class="example-btn" onclick="convertQuick(500)">R$ 500</button>
+                <button class="example-btn" onclick="convertQuick(1000)">R$ 1.000</button>
+                <button class="example-btn" onclick="convertQuick(5000)">R$ 5.000</button>
+                <button class="example-btn" onclick="convertQuick(10000)">R$ 10.000</button>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

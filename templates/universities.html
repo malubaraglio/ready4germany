@@ -1,0 +1,236 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<section class="page-hero">
+    <h1>🎓 Universities</h1>
+    <p>Find the best universities in Germany for your degree</p>
+</section>
+
+<section class="uni-section">
+    <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterUnis('all', this)">All</button>
+        <button class="filter-btn" onclick="filterUnis('BWL', this)">BWL</button>
+        <button class="filter-btn" onclick="filterUnis('VWL', this)">VWL</button>
+        <button class="filter-btn" onclick="filterUnis('ChemEng', this)">Chem. Engineering</button>
+    </div>
+
+    <div class="uni-grid" id="uni-grid">
+
+        <div class="uni-card" data-courses="BWL ChemEng">
+            <div class="uni-header">
+                <h2>TU Munich (TUM)</h2>
+                <span class="uni-badge top">Top 1 Germany</span>
+            </div>
+            <p class="uni-city">📍 Munich</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">Chem. Engineering</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€144/semester</span>
+                </div>
+            </div>
+            <a href="https://www.tum.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL">
+            <div class="uni-header">
+                <h2>LMU Munich</h2>
+                <span class="uni-badge">Top 2 Germany</span>
+            </div>
+            <p class="uni-city">📍 Munich</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€144/semester</span>
+                </div>
+            </div>
+            <a href="https://www.lmu.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL ChemEng">
+            <div class="uni-header">
+                <h2>Humboldt University</h2>
+                <span class="uni-badge">Top 3 Germany</span>
+            </div>
+            <p class="uni-city">📍 Berlin</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+                <span class="course-tag">Chem. Engineering</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€314/semester</span>
+                </div>
+            </div>
+            <a href="https://www.hu-berlin.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL">
+            <div class="uni-header">
+                <h2>Goethe University</h2>
+                <span class="uni-badge">Top Finance School</span>
+            </div>
+            <p class="uni-city">📍 Frankfurt</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€314/semester</span>
+                </div>
+            </div>
+            <a href="https://www.goethe-university-frankfurt.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+<div class="uni-card" data-courses="ChemEng">
+            <div class="uni-header">
+                <h2>KIT</h2>
+                <span class="uni-badge top">Top Engineering</span>
+            </div>
+            <p class="uni-city">📍 Karlsruhe</p>
+            <div class="uni-courses">
+                <span class="course-tag">Chem. Engineering</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€156/semester</span>
+                </div>
+            </div>
+            <a href="https://www.kit.edu" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL">
+            <div class="uni-header">
+                <h2>University of Mannheim</h2>
+                <span class="uni-badge top">Top Business School</span>
+            </div>
+            <p class="uni-city">📍 Mannheim</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€156/semester</span>
+                </div>
+            </div>
+            <a href="https://www.uni-mannheim.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL ChemEng">
+            <div class="uni-header">
+                <h2>Freie Universität Berlin</h2>
+                <span class="uni-badge">Top 5 Germany</span>
+            </div>
+            <p class="uni-city">📍 Berlin</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+                <span class="course-tag">Chem. Engineering</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€314/semester</span>
+                </div>
+            </div>
+            <a href="https://www.fu-berlin.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+
+        <div class="uni-card" data-courses="BWL VWL">
+            <div class="uni-header">
+                <h2>University of Frankfurt</h2>
+                <span class="uni-badge">Finance Hub</span>
+            </div>
+            <p class="uni-city">📍 Frankfurt</p>
+            <div class="uni-courses">
+                <span class="course-tag">BWL</span>
+                <span class="course-tag">VWL</span>
+            </div>
+            <div class="uni-info">
+                <div class="uni-info-item">
+                    <span class="info-label">Application Deadline</span>
+                    <span class="info-value">🗓 July 15</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Language</span>
+                    <span class="info-value">🇩🇪 German</span>
+                </div>
+                <div class="uni-info-item">
+                    <span class="info-label">Tuition</span>
+                    <span class="info-value">💶 ~€314/semester</span>
+                </div>
+            </div>
+            <a href="https://www.uni-frankfurt.de" target="_blank" class="uni-link">Visit Website →</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

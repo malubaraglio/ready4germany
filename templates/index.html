@@ -1,0 +1,46 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<section class="hero">
+    <h1>Your toolkit for studying in Germany 🇩🇪</h1>
+    <p class="subtitle">Everything a international student needs to plan their move to Germany in one place!</p>
+    <a href="/cost" class="btn">Get Started</a>
+</section>
+
+<section class="about">
+    <h2>Why I built this:</h2>
+    <p>
+        Hi, I'm Maria Luisa Beltrão Baraglio, a Brazilian student who completed Harvard's CS50 and is preparing to study
+        Business Administration or Chemical Engineering in Germany. When I started planning my move, I realized there was
+        no single tool that brought together cost of living, currency conversion, budget planning,
+        and university information for international students like me.
+    </p>
+    <p>
+        So I built one. Ready4Germany is my CS50 Final Project, and I hope it helps every
+        international student who is chasing their dream of studying in Germany.
+    </p>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>💶 Cost of Living</h3>
+        <p>Compare living costs across major German cities.</p>
+        <a href="/cost">Explore →</a>
+    </div>
+    <div class="card">
+        <h3>💱 Currency Converter</h3>
+        <p>Convert BRL to EUR with real-time exchange rates.</p>
+        <a href="/converter">Explore →</a>
+    </div>
+    <div class="card">
+        <h3>📊 Budget Planner</h3>
+        <p>Simulate your monthly expenses as a student in Germany.</p>
+        <a href="/budget">Explore →</a>
+    </div>
+    <div class="card">
+        <h3>🎓 Universities</h3>
+        <p>Find the best universities and track your application deadlines.</p>
+        <a href="/universities">Explore →</a>
+    </div>
+</section>
+{% endblock %}

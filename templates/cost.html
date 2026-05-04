@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<section class="page-hero">
+    <h1>💶 Cost of Living</h1>
+    <p>Compare monthly expenses across major German cities</p>
+</section>
+
+<section class="cost-section">
+    <div class="city-grid">
+        {% for city, data in cities.items() %}
+        <div class="city-card">
+            <div class="city-header">
+                <h2>{{ city }}</h2>
+                {% if city == 'Munich' %}
+                <span class="badge">Most Expensive</span>
+                {% elif city == 'Berlin' %}
+                <span class="badge green">Most Affordable</span>
+                {% endif %}
+            </div>
+            <div class="cost-items">
+                <div class="cost-item">
+                    <span>🏠 Rent (1 bedroom)</span>
+                    <span>€{{ data.rent }}</span>
+                </div>
+                <div class="cost-item">
+                    <span>🛒 Food</span>
+                    <span>€{{ data.food }}</span>
+                </div>
+                <div class="cost-item">
+                    <span>🚇 Transport</span>
+                    <span>€{{ data.transport }}</span>
+                </div>
+                <div class="cost-item">
+                    <span>💡 Utilities</span>
+                    <span>€{{ data.utilities }}</span>
+                </div>
+                <div class="cost-item">
+                    <span>🎭 Entertainment</span>
+                    <span>€{{ data.entertainment }}</span>
+                </div>
+            </div>
+            <div class="city-total">
+                <span>Monthly Total</span>
+                <span class="total-value">€{{ data.total }}</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
